@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Acme — Beautiful Landing Page</title>
+  <meta name="description" content="A modern responsive landing page example (HTML + CSS)"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#">
+        <div class="logo">A</div>
+        <div>
+          <div style="font-weight:800">Acme</div>
+          <div style="font-size:12px;color:var(--muted);margin-top:3px">Modern product UI</div>
+        </div>
+      </a>
+
+      <nav>
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+        <a class="cta" href="#get-started">Get started</a>
+      </nav>
+    </header>
+
+    <main role="main" aria-labelledby="hero-title">
+      <section class="hero" aria-label="hero">
+        <div style="max-width:650px">
+          <div class="accent-pill">New</div>
+          <h1 id="hero-title">Build beautiful products faster — delightful UI &amp; blazing performance</h1>
+          <p class="lead">Ship landing pages, marketing sites, and small webapps with a minimal, accessible, and responsive foundation. Works on desktops and mobile.</p>
+
+          <div class="cta-row">
+            <button class="btn btn-primary" id="primaryCta">Start free trial</button>
+            <button class="btn btn-ghost" onclick="document.getElementById('features').scrollIntoView({behavior:'smooth'})">See features</button>
+          </div>
+
+          <div class="feature-list" id="features" style="margin-top:26px">
+            <div class="feature"><strong>Fast</strong> Optimized markup and accessible interactions.</div>
+            <div class="feature"><strong>Responsive</strong> Looks great on any screen size.</div>
+            <div class="feature"><strong>Accessible</strong> Built with keyboard and screen reader friendliness in mind.</div>
+            <div class="feature"><strong>Customizable</strong> Easy to theme using CSS variables.</div>
+          </div>
+
+        </div>
+      </section>
+
+      <aside class="card" aria-label="signup card">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">
+          <div style="font-weight:700">Get early access</div>
+          <div style="font-size:13px;color:var(--muted)">No credit card</div>
+        </div>
+
+        <div class="mock" role="img" aria-label="app preview">
+          <div class="title">Acme Dashboard</div>
+          <div style="font-size:13px;color:var(--muted)">Overview • Analytics • Realtime</div>
+
+          <div style="display:flex;gap:10px;margin-top:12px">
+            <div style="flex:1;background:linear-gradient(90deg, rgba(255,255,255,0.02), transparent);padding:8px;border-radius:10px">
+              <div style="font-size:12px;color:var(--muted)">Visitors</div>
+              <div style="font-weight:800;margin-top:6px">12.4k</div>
+            </div>
+            <div style="width:120px;background:linear-gradient(90deg, rgba(255,255,255,0.02), transparent);padding:8px;border-radius:10px">
+              <div style="font-size:12px;color:var(--muted)">Conversion</div>
+              <div style="font-weight:800;margin-top:6px">4.1%</div>
+            </div>
+          </div>
+
+          <div class="stat-row">
+            <div>Live • 2 regions</div>
+            <div>v1.3.0</div>
+          </div>
+        </div>
+
+        <form class="mini-form" id="signupForm" style="margin-top:14px" onsubmit="event.preventDefault();signup()">
+          <input id="email" type="email" placeholder="you@company.com" required aria-label="email" />
+          <button class="btn btn-primary" type="submit">Join</button>
+        </form>
+
+        <div class="muted-small">We’ll email you a link to claim your account. By signing up you accept our terms.</div>
+      </aside>
+
+    </main>
+
+</body>
+</html>
